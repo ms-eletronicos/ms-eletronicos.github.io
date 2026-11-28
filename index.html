@@ -53,7 +53,7 @@ for(let i=1;i<=34;i++){
   if(i===7 || i===19) continue;
   let div = document.createElement('div'); div.className='card';
   let esg = estoque[i]===0;
-  div.innerHTML = (esg?'<div class="esgotado">ESGOTADO</div>':'') + '<img src="foto'+i+'.PNG"><p>'+nomes[i]+'</p><button '+(esg?'disabled':'')+' onclick="add('+i+')">Adicionar ao Carrinho</button>';
+  div.innerHTML = (esg?'<div class="esgotado">ESGOTADO</div>':'') + '<img src="foto'+i+'.PNG"><p>'+nomes[i]+'</p><p style="color:#666;font-size:13px">Estoque: '+estoque[i]+'</p><button '+(esg?'disabled':'')+' onclick="add('+i+')">Adicionar ao Carrinho</button>';
   galeria.appendChild(div);
 }
 function add(id){
