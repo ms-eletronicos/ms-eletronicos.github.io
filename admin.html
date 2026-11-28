@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Admin - MS Eletrônicos</title>
-<style>body{font-family:Arial;padding:15px;background:#f5f5f5}input,button{padding:10px;margin:4px 0;width:100%;box-sizing:border-box;border-radius:8px;border:1px solid #ddd}button{background:#000;color:#fff;font-weight:bold;border:0}.card{background:#fff;padding:12px;border-radius:12px;margin:10px 0}.card img{width:100%;border-radius:8px}.verde{background:#25D366}textarea{width:100%;height:220px;padding:10px}</style></head>
+<style>body{font-family:Arial;padding:15px;background:#f5f5f5}input,button{padding:10px;margin:4px 0;width:100%;box-sizing:border-box;border-radius:8px;border:1px solid #ddd}button{background:#000;color:#fff;font-weight:bold;border:0}.card{background:#fff;padding:12px;border-radius:12px;margin:10px 0}.card img{width:150px;height:150px;object-fit:cover;border-radius:8px}.verde{background:#25D366}textarea{width:100%;height:220px;padding:10px}</style></head>
 <body>
-<div id="login"><h2>Admin MS Eletrônicos</h2><p>Senha:</p><input type="password" id="senha" placeholder="Digite a senha"><button onclick="entrar()">Entrar</button><p style="font-size:13px;color:#666">Senha inicial: miley123</p></div>
+<div id="login"><h2>Admin MS Eletrônicos</h2><p>Senha:</p><input type="password" id="senha" placeholder="Digite a senha"><button onclick="entrar()">Entrar</button><p style="font-size:13px;color:#666">Senha inicial: 6047</p></div>
 <div id="painel" style="display:none">
 <h2>Produtos</h2>
 <button class="verde" onclick="mostrarAdd()">+ Adicionar Produto Novo</button>
@@ -20,7 +20,7 @@
 <button onclick="copiar()">Copiar Código</button>
 </div>
 <script>
-const SENHA="miley123";
+const SENHA="6047";
 let nomes={1:"Carregador veicular",2:"Fonte TV BOX",3:"Carregador de bateria",4:"Carregador rápido Tipo C",5:"Carregador turbo iPhone",6:"Carregador inteligente Tipo C",8:"Carregador rápido Tipo C preto",9:"Carregador rápido Tipo C Lelong",10:"Fonte de carregamento rápido",11:"Fonte de carregamento turbo",12:"Cabo de iPhone com suporte",13:"Cabo 4 em 1",14:"Cabo V8 preto",15:"Cabo Tipo C ou iPhone a'gold",16:"Cabo Tipo C preto Kridi",17:"Cabo Tipo C com cor Inova",18:"Cabo iPhone preto Kiveo",20:"Fone sem fio Bluetooth",21:"Fone S10+ ou FO-11",22:"Adaptador OTG Tipo C",23:"Adaptador OTG V8",24:"Adaptador iPhone - P2",25:"Bluetooth car",26:"Bomba elétrica p/ galão de água",27:"Máquina de cortar cabelo profissional",28:"Controle p/ TV BOX",29:"Suporte para celular",30:"Pisca pisca rosa",31:"Mixer",32:"Copo Stanley 150ml",33:"Batom mágico",34:"Raspadinha de brincos"};
 let estoque={1:2,2:1,3:1,4:1,5:0,6:1,8:2,9:1,10:2,11:2,12:3,13:3,14:2,15:2,16:3,17:7,18:1,20:3,21:4,22:1,23:2,24:2,25:1,26:1,27:2,28:2,29:3,30:6,31:2,32:1,33:5,34:62};
 let precos=JSON.parse(localStorage.getItem('precosMS')||'{}');
